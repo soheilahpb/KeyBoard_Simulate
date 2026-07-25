@@ -1,12 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="src/css/output.css">
+    <link rel="stylesheet" href="src/font/bootstrap-icons.min.css">
     <title>Document</title>
 </head>
+
 <body>
-      
+    <main class="w-full h-screen flex items-center justify-center">
+        <section id="keyBoard" class="w-[70%] p-4 bg-[#BCBBDB] rounded-4xl **:capitalize shadow-2xl inset-shadow-2xs">
+            <ul class="w-full  py-2 flex items-center justify-evenly *:rounded-full *:bg-[#D7D9F8] *:text-[#9092b1] *:text-sm *:h-10 *:flex *:items-center *:justify-center *:shadow-2xl *:border *:border-b-gray-950">
+                <li class="w-[5%]">esc</li>
+                <li class="w-[4.5%]">f1</li>
+                <li class="w-[4.5%]">f2</li>
+                <li class="w-[4.5%]">f3</li>
+                <li class="w-[4.5%]">f4</li>
+                <li class="w-[4.5%]">f5</li>
+                <li class="w-[4.5%]">f6</li>
+                <li class="w-[4.5%]">f7</li>
+                <li class="w-[4.5%]">f8</li>
+                <li class="w-[4.5%]">f9</li>
+                <li class="w-[4.5%]">f10</li>
+                <li class="w-[4.5%]">f11</li>
+                <li class="w-[4.5%]">f12</li>
+                <li class="w-[7%]">print</li>
+            </ul>
+            <ul class="w-full  py-2 flex items-center justify-evenly *: *:p-1 *:rounded-full *:bg-[#D7D9F8]  *:text-[#9092b1] *:text-xs *:h-10 **:flex **:items-center **:justify-center **:flex-wrap *:shadow-2xl *:border *:border-b-gray-950">
+                <li class="w-[4.5%]">
+                    <ul class="*:w-full">
+                        <li>`</li>
+                        <li>~</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="*:w-full">
+                        <li>!</li>
+                        <li>1</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="*:w-full">
+                        <li>@</li>
+                        <li>2</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="*:w-full">
+                        <li>#</li>
+                        <li>3</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="*:w-full">
+                        <li>$</li>
+                        <li>4</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="*:w-full">
+                        <li>%</li>
+                        <li>5</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="*:w-full">
+                        <li>^</li>
+                        <li>6</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="*:w-full">
+                        <li>&</li>
+                        <li>7</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="flex items-center justify-center flex-wrap *:w-full">
+                        <li>*</li>
+                        <li>8</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="flex items-center justify-center flex-wrap *:w-full">
+                        <li>(</li>
+                        <li>9</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="flex items-center justify-center flex-wrap *:w-full">
+                        <li>)</li>
+                        <li>0</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="flex items-center justify-center flex-wrap *:w-full">
+                        <li>_</li>
+                        <li>-</li>
+                    </ul>
+                </li>
+                <li class="w-[4.5%]">
+                    <ul class="flex items-center justify-center flex-wrap *:w-full">
+                        <li>+</li>
+                        <li>=</li>
+                    </ul>
+                </li>
+                <li class="w-[9%] capitalize">backspace</li>
+            </ul>
+            <ul class="w-full  py-2 flex items-center justify-evenly *: *:p-1 *:rounded-full *:bg-[#D7D9F8] *:text-[#9092b1] *:text-sm *:h-10 *:flex *:items-center *:justify-center *:shadow-2xl *:border *:border-b-gray-950">
+                <li class="w-[9%]">tab</li>
+                <li class="w-[4.5%]">q</li>
+                <li class="w-[4.5%]">w</li>
+                <li class="w-[4.5%]">e</li>
+                <li class="w-[4.5%]">r</li>
+                <li class="w-[4.5%]">t</li>
+                <li class="w-[4.5%]">y</li>
+                <li class="w-[4.5%]">u</li>
+                <li class="w-[4.5%]">i</li>
+                <li class="w-[4.5%]">o</li>
+                <li class="w-[4.5%]">p</li>
+                <li class="w-[4.5%]">[</li>
+                <li class="w-[4.5%]">]</li>
+                <li class="w-[4.5%]">\</li>
+            </ul>
+            <ul class="w-full  py-2 flex items-center justify-evenly *: *:p-1 *:rounded-full *:bg-[#D7D9F8] *:text-[#9092b1] *:text-sm *:h-10 *:flex *:items-center *:justify-center *:shadow-2xl *:border *:border-b-gray-950">
+                <li class="w-[9%]">capslock</li>
+                <li class="w-[4.5%]">a</li>
+                <li class="w-[4.5%]">s</li>
+                <li class="w-[4.5%]">d</li>
+                <li class="w-[4.5%]">f</li>
+                <li class="w-[4.5%]">g</li>
+                <li class="w-[4.5%]">h</li>
+                <li class="w-[4.5%]">j</li>
+                <li class="w-[4.5%]">k</li>
+                <li class="w-[4.5%]">l</li>
+                <li class="w-[4.5%]">;</li>
+                <li class="w-[4.5%]">'</li>
+                <li class="w-[9%]">enter</li>
+            </ul>
+            <ul class="w-full  py-2 flex items-center justify-evenly *: *:p-1 *:rounded-full *:bg-[#D7D9F8] *:text-[#9092b1] *:text-sm *:h-10 *:flex *:items-center *:justify-center *:shadow-2xl *:border *:border-b-gray-950">
+                <li class="w-[11.25%]">shift</li>
+                <li class="w-[4.5%]">z</li>
+                <li class="w-[4.5%]">x</li>
+                <li class="w-[4.5%]">c</li>
+                <li class="w-[4.5%]">v</li>
+                <li class="w-[4.5%]">b</li>
+                <li class="w-[4.5%]">n</li>
+                <li class="w-[4.5%]">m</li>
+                <li class="w-[4.5%]">,</li>
+                <li class="w-[4.5%]">.</li>
+                <li class="w-[4.5%]">/</li>
+                <li class="w-[11.25%]">shift</li>
+            </ul>
+            <ul class="w-full  py-2 flex items-center justify-evenly *: *:text-[#9092b1] *:text-sm *:h-10 *:flex *:items-center *:justify-center ">
+                <li class="p-1 rounded-full bg-[#D7D9F8] w-[6%] shadow-2xl border border-b-gray-950">ctrl</li>
+                <li class="p-1 rounded-full bg-[#D7D9F8] w-[4.5%] shadow-2xl border border-b-gray-950">fn</li>
+                <li class="p-1 rounded-full bg-[#D7D9F8] w-[6%] shadow-2xl border border-b-gray-950">alt</li>
+                <li class="p-1 rounded-full bg-[#D7D9F8] w-[40%] shadow-2xl border border-b-gray-950"></li>
+                <li class="p-1 rounded-full bg-[#D7D9F8] w-[6%] shadow-2xl border border-b-gray-950">alt</li>
+                <li class="p-1 rounded-full bg-[#D7D9F8] w-[6%] shadow-2xl border border-b-gray-950">ctrl</li>
+                <li class="p-1 rounded-full bg-[#D7D9F8] w-[4.5%] shadow-2xl border border-b-gray-950"><i class="bi bi-caret-left-fill"></i></li>
+                <li class="w-[5%]">
+                    <ul class="*:rounded-full *:bg-[#D7D9F8] *:w-full w-full *:my-0.5 *:flex *:items-center *:justify-center *:shadow-2xl *:border *:border-b-gray-950">
+                        <li><i class="bi bi-caret-up-fill"></i></li>
+                        <li><i class="bi bi-caret-down-fill"></i></li>
+                    </ul>
+                </li>
+                <li class="p-1 rounded-full bg-[#D7D9F8] w-[4.5%] shadow-2xl border border-b-gray-950"><i class="bi bi-caret-right-fill"></i></li>
+            </ul>
+        </section>
+    </main>
 </body>
+
 </html>
